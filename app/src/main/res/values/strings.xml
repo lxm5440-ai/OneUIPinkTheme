@@ -2,4 +2,5 @@
 <resources>
  <string name="app_name">粉色时钟天气</string>
  <string name="widget_desc">粉色卡片时钟、农历节日与天气（默认罗甸县）</string>
+ <string name="sticker_desc">粉色贴纸，点开对应应用</string>
 </resources>

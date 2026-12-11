@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
  <uses-permission android:name="android.permission.INTERNET"/>
  <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+ <queries><package android:name="com.tencent.mm"/><package android:name="com.tencent.mobileqq"/><package android:name="com.eg.android.AlipayGphone"/><package android:name="com.autonavi.minimap"/><package android:name="com.ss.android.ugc.aweme"/><package android:name="com.sec.android.app.camera"/><package android:name="com.android.camera2"/><package android:name="com.sec.android.gallery3d"/><package android:name="com.google.android.apps.photos"/><package android:name="com.samsung.android.calendar"/><package android:name="com.xlm.calendar"/><package android:name="com.sec.android.app.popupcalculator"/><package android:name="com.xlm.calculator"/></queries>
  <application android:label="粉色时钟天气" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:theme="@style/AppTheme" android:allowBackup="true">
   <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
    <intent-filter>
@@ -15,6 +16,42 @@
     <action android:name="com.xlm.pinkwidget.REFRESH"/>
    </intent-filter>
    <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Wechat" android:exported="true" android:label="微信贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_wechat"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Qq" android:exported="true" android:label="QQ贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_qq"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Alipay" android:exported="true" android:label="支付宝贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_alipay"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Amap" android:exported="true" android:label="高德贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_amap"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Douyin" android:exported="true" android:label="抖音贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_douyin"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Camera" android:exported="true" android:label="相机贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_camera"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Gallery" android:exported="true" android:label="相册贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_gallery"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Calendar" android:exported="true" android:label="日历贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_calendar"/>
+  </receiver>
+  <receiver android:name=".StickerWidget$Calculator" android:exported="true" android:label="计算器贴纸">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sticker_calculator"/>
   </receiver>
  </application>
 </manifest>
